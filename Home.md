@@ -1,1 +1,2 @@
 - [intuit/auto](https://github.com/intuit/auto)
+- [intuit/auto/plugins/slack](https://github.com/intuit/auto/tree/master/plugins/slack)
